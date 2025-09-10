@@ -1,0 +1,57 @@
+# This is a standard .gitignore file for modern .NET projects.
+
+## Visual Studio / .NET Core specific ##
+# Ignores build output directories
+[Bb]in/
+[Oo]bj/
+
+# Ignores Visual Studio IDE specific files and folders
+.vs/
+.vscode/
+
+# Ignores user-specific files
+*.user
+*.suo
+
+# Ignores local development settings. It's a best practice to not commit
+# these files as they may contain secrets or local machine configurations.
+# Provide an appsettings.Development.json.template file instead.
+appsettings.Development.json
+
+## Entity Framework ##
+# Ignores EF Core database model files
+*.dbmdl
+
+## General ##
+# Ignores log files
+*.log
+*.log.*
+
+# Ignores local package caches
+[Pp]ackages/
+
+# Ignores test results and coverage reports
+*.nupkg
+*.nuget.props
+*.nuget.targets
+TestResult/
+*.VisualState.xml
+*.coverage
+*.coveragexml
+
+## OS generated files ##
+# Windows
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+## JetBrains Rider specific ##
+.idea/
